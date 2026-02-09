@@ -4,73 +4,69 @@ export const navItems: NavItem[] = [
   {
     navCap: 'Dashboards',
   },
-  // {
-  //   displayName: 'Dashboard 1',
-  //   iconName: 'solar:widget-add-line-duotone',
-  //   route: '/dashboards/dashboard1',
-  // },
-    {
+
+  {
     displayName: 'Dashboard',
     iconName: 'solar:widget-add-line-duotone',
     route: '/dashboards/dashboard2',
   },
-
   {
     divider: true,
     navCap: 'Cloud',
   },
   {
     displayName: 'Server',
-    iconName: 'solar:chat-round-line-line-duotone',
+    iconName: 'solar:server-linear',
     route: 'apps/chat',
   },
   {
     displayName: 'Volumes',
-    iconName: 'solar:calendar-mark-line-duotone',
+    iconName: 'solar:database-linear',
     route: 'apps/calendar',
   },
   {
     displayName: 'Images',
-    iconName: 'solar:letter-line-duotone',
+    iconName: 'solar:gallery-linear',
     route: 'apps/email/inbox',
   },
   {
     displayName: 'Networking',
-    iconName: 'solar:clapperboard-edit-line-duotone',
+    iconName: 'solar:global-linear', // Internet / connectivity
     route: 'apps/kanban',
   },
   {
     displayName: 'Kuberneties',
-    iconName: 'solar:clapperboard-edit-line-duotone',
+    iconName: 'solar:box-linear', // Container / cluster feel
     route: 'apps/kanban',
   },
   {
-    displayName: 'Object Storage',
-    iconName: 'solar:clapperboard-edit-line-duotone',
+    displayName: 'Snapshots',
+    iconName: 'solar:camera-linear', // Snapshot / capture state
     route: 'apps/kanban',
   },
   {
-    displayName: 'Orchastration',
-    iconName: 'solar:clapperboard-edit-line-duotone',
+    displayName: 'Backup',
+    iconName: 'solar:cloud-upload-linear', // Backup to cloud
     route: 'apps/kanban',
   },
   {
-    displayName: 'Access',
-    iconName: 'solar:clapperboard-edit-line-duotone',
+    displayName: 'Networks',
+    iconName: 'solar:server-path-linear', // Network path / infra network
     route: 'apps/kanban',
   },
+
   {
     divider: true,
     navCap: 'Account',
   },
   {
-    displayName: 'Finnace',
-    iconName: 'solar:chat-round-line-line-duotone',
+    displayName: 'Finance',
+    iconName: 'solar:wallet-linear',
     route: 'apps/chat',
   },
   {
     displayName: 'Settings',
-    iconName: 'solar:calendar-mark-line-duotone',
+    iconName: 'solar:settings-linear',
     route: 'apps/calendar',
   },
   {
@@ -79,17 +75,17 @@ export const navItems: NavItem[] = [
   },
   {
     displayName: 'Docs',
-    iconName: 'solar:chat-round-line-line-duotone',
+    iconName: 'solar:document-text-linear',
     route: 'apps/chat',
   },
   {
     displayName: 'Support',
-    iconName: 'solar:calendar-mark-line-duotone',
+    iconName: 'solar:headphones-round-linear',
     route: 'apps/calendar',
   },
   {
     displayName: 'AI Super cloud',
-    iconName: 'solar:calendar-mark-line-duotone',
+    iconName: 'solar:cloud-bolt-linear',
     route: 'apps/calendar',
   },
 ];
