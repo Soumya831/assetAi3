@@ -9,6 +9,9 @@ import { AppRevenueForecastComponent } from 'src/app/components/dashboard2/reven
 import { AppSalesLocationsComponent } from 'src/app/components/dashboard2/sales-locations/sales-locations.component';
 import { AppSubscriptionsComponent } from 'src/app/components/dashboard2/subscriptions/subscriptions.component';
 import { AppYourPerformanceComponent } from "src/app/components/dashboard1/your-performance/your-performance.component";
+import { InfrastructureComponent } from "src/app/components/dashboard1/infrastructure/infrastructure.component";
+import { StorageComponent } from "src/app/components/dashboard1/storage/storage.component";
+import { ComputeComponent } from "src/app/components/dashboard1/compute/compute.component";
 
 @Component({
   selector: 'app-dashboard2',
@@ -23,7 +26,10 @@ import { AppYourPerformanceComponent } from "src/app/components/dashboard1/your-
     LastMonthComponent,
     CurrentMonthComponent,
     MonthEndComponent,
-    AppYourPerformanceComponent
+    AppYourPerformanceComponent,
+    InfrastructureComponent,
+    StorageComponent,
+    ComputeComponent
 ],
   templateUrl: './dashboard2.component.html',
 })
